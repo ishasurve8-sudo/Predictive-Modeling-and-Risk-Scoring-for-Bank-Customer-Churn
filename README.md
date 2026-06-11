@@ -1,22 +1,17 @@
-# 🏦 European Bank Churn Analytics
+Predictive Modeling and Risk Scoring for Bank Customer Churn
 
-A Streamlit web application for predicting customer churn using machine learning.
+A machine learning web app to predict customer churn for banks.
 
-## Features
-- Exploratory Data Analysis (EDA)
-- 5 ML Models: Logistic Regression, Decision Tree, Random Forest, Gradient Boosting, XGBoost
-- Individual customer risk calculator with gauge chart
-- What-If scenario simulator
-- ROC curves and confusion matrices
+Live App:
+https://predictive-modeling-and-risk-scoring-for-bank-customer-churn-e.streamlit.app/
 
-## Live App
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](YOUR_STREAMLIT_URL_HERE)
+Features
+- Predicts whether a customer will churn or not
+- Interactive dashboard with visualizations
+- Built with Streamlit and Python
 
-## Run Locally
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-## Dataset
-European Bank customer dataset with 10,000 rows and 14 columns.
+ Tech Stack
+- Python
+- Streamlit
+- Scikit-learn
+- Pandas
